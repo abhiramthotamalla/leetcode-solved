@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1267-count-servers-that-communicate](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1267-count-servers-that-communicate) |
+| [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -52,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0204-count-primes](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Enumeration
 |  |
@@ -114,4 +116,16 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0004-median-of-two-sorted-arrays) |
+## Design
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
+## Data Stream
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
+## Prefix Sum
+|  |
+| ------- |
+| [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
 <!---LeetCode Topics End-->
