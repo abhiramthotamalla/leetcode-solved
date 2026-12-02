@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0204-count-primes) |
+| [0264-ugly-number-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0264-ugly-number-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
@@ -111,6 +112,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0264-ugly-number-ii) |
 | [3693-climbing-stairs-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3693-climbing-stairs-ii) |
 ## Divide and Conquer
 |  |
@@ -128,4 +130,12 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
+## Hash Table
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0264-ugly-number-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0264-ugly-number-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0264-ugly-number-ii) |
 <!---LeetCode Topics End-->
