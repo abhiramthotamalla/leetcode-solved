@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Array
 |  |
@@ -118,6 +120,7 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0264-ugly-number-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3693-climbing-stairs-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3693-climbing-stairs-ii) |
 ## Divide and Conquer
 |  |
