@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [2256-minimum-average-difference](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3693-climbing-stairs-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3693-climbing-stairs-ii) |
@@ -138,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2256-minimum-average-difference) |
 ## Hash Table
 |  |
 | ------- |
