@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2104-sum-of-subarray-ranges) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -41,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1352-product-of-the-last-k-numbers](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1899-merge-triplets-to-form-target-triplet) |
+| [2104-sum-of-subarray-ranges](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2256-minimum-average-difference) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -173,4 +175,8 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1201-ugly-number-iii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
