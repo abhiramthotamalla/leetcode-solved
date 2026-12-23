@@ -62,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0204-count-primes](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0264-ugly-number-ii) |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1201-ugly-number-iii) |
@@ -92,11 +93,13 @@ Collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
 | [1267-count-servers-that-communicate](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
 | [1267-count-servers-that-communicate](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
@@ -166,10 +169,12 @@ Collection of LeetCode questions to ace the coding interview!
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
 | [1201-ugly-number-iii](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
@@ -179,4 +184,12 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/2104-sum-of-subarray-ranges) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
