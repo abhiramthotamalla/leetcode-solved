@@ -194,4 +194,8 @@ Collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/0365-water-and-jug-problem) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/abhiramthotamalla/leetcode-solved/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
